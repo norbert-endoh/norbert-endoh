@@ -2,7 +2,7 @@
 
 **Vulnerability Analyst & SOC Analyst** · CompTIA Security+ · Katy, TX
 
-I find security weaknesses, prove they're real, and verify the fix actually works. I'm moving into cybersecurity after 5+ years in 24/7 security operations with the Texas Department of Criminal Justice, backed by a 13-week, 100+ hour hands-on cybersecurity program and a Bachelor's in Cybersecurity in progress at Strayer University (expected Sep 2027).
+I find security weaknesses, prove they're real, and verify the fix actually works. I'm moving into cybersecurity after 5+ years in 24/7 security operations with the Texas Department of Criminal Justice, backed by a 13-week, 100+ hour hands-on cybersecurity program and a B.S. in Information Technology (Cybersecurity concentration) in progress at Strayer University (expected Sep 2027). 
 
 ## Featured Projects (pinned below)
 
