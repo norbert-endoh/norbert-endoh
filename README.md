@@ -20,6 +20,6 @@ I find security weaknesses, prove they're real, and verify the fix actually work
 **Web & platforms:** Burp Suite · OWASP ZAP · OWASP Top 10 · Kali Linux · Ubuntu Server · Windows · VMware
 
 ## Certifications
-CompTIA Security+ CE · Cisco Ethical Hacker · Hands-On Cyber Security Training (HAC-CS358) · AWS Academy Cloud Foundations
+CompTIA Security+ CE · Cisco Ethical Hacker · Hands-On Cyber Security Training (HAC-CS358) · AWS Academy Cloud Foundations · Mastercard Cybersecurity Simulation (Forage)
 
 📫 [linkedin.com/in/norbert26](https://www.linkedin.com/in/norbert26) · Open to Vulnerability Analyst and SOC Analyst roles
